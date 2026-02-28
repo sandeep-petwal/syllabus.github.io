@@ -4,7 +4,7 @@ loaderClick = function () {
 }
 insta = function () {
     // window.location.href = "https://t.me/sanju_petwal";
-    window.open('https://www.instagram.com/sanju.petwal', '_blank');
+    window.open('https://www.instagram.com/ ', '_blank');
 }
 
 
